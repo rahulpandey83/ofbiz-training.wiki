@@ -1,48 +1,40 @@
+```JSON
 {
-  "employees": {
-    "employee": [
+   "name":"Rahul Pandey",
+   "contactNo":"8817654463",
+   "gender":"M",
+   "email":"rahul.pandey@hotwaxsystems.com",
+   "organisation":"Hotwax Systems",
+   "dateOfBirth":"1999/06/24",
+   "address":[
       {
-        "partyID": "123456789",
-        "partyType": "PERSON",
-        "partystatus": "PARTY_ENABLED",
-        "role": "Employee"
+         "name":"Rahul Pandey S/O Deepak Pandey",
+         "buildingNo":"53",
+         "line1":"New kamal nagar",
+         "line2":"Rao, AB road Indore",
+         "city":"Indore",
+         "state":"Madhya Pradesh",
+         "country":"India",
+         "pincode":"453331",
+         "addressType":"Home"
       },
       {
-        "Title": "Mr",
-        "Firstname": "Rahul",
-        "LastName": "pandey",
-        "nickname": "Bhaiyu",
-        "gender": "Male",
-        "Birthdate": "24-06-1999"
-      },
-      {
-        "Email_Address": "rahulpandey66666666@gmail.com",
-        "Purposes": "PRIMARY E-MAIL ADDRESS"
-      },
-      {
-        "POSTAL_ADDRESS": "53 New kamal nagar",
-        "To Name": "Rahul",
-        "Address Line": "Rao",
-        "City": "Indore",
-        "State": "MP",
-        "Postal Code": "453331",
-        "Country": "india"
-      },
-      {
-        "PHONE_MOBILE": "8817654463",
-        "Purposes": "main phone number"
-      },
-      {
-        "PHONE_HOME": "8817654463",
-        "Contact Purpose": "Main phone number"
-      },
-      {
-        "GERNRAL_LOCATION": "53 New kamal nagar,rao indore,MP"
-      },
-      {
-        "User Login Id": "rahulPandey",
-        "Password": "Rahul@123"
+         "name":"Hotwax Systems",
+         "buildingNo":"80",
+         "line1":"Scheme Number 78",
+         "line2":"Part II, Vijay Nagar",
+         "city":"Indore",
+         "state":"Madhya Pradesh",
+         "country":"India",
+         "postalCode":"452010",
+         "addressType":"Office"
       }
-    ]
-  }
+   ]
 }
+```
+# Insert Queries
+
+```SQL
+INSERT INTO PARTY (PARTY_ID, PARTY_TYPE_ID, STATUS_ID) VALUES ("10000", "PERSON", "PARTY_ENABLED")
+```
+
