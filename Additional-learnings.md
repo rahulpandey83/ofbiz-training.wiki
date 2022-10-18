@@ -47,5 +47,13 @@ Basically, In ofbiz, We can Achieve Many to Many relationships using assoc entit
 ***
 
 # Nomenclature
+
+Nomenclature is the rules/format of naming.
+
+In code, nomenclature is an essential part of good practices in programming. Certain standards have been followed in nomenclature.
+
+***
+
+
 # Extensiblity
 # ONDS(Open network digital commerce)
