@@ -35,6 +35,7 @@ A generic Enumeration is an alternative to a *Type entity when the need for a se
 A many-to-many relationship occurs when multiple records in a table are associated with multiple records in another table.
 
 **many-to-many in Ofbiz**
+
 Basically, In ofbiz, We can Achieve Many to Many relationships using assoc entities
 
 **Example**
