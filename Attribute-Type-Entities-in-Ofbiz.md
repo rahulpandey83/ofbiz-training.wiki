@@ -1,3 +1,5 @@
+# All Attribute Type Entity
+
 * PartyTyoeAttr
 * RoleTypeAttr
 * ContactMechTypeAttr
