@@ -3,6 +3,14 @@
 
 In general, an attribute is a property or characteristic. In using or programming computers, an attribute is a changeable property or characteristic of some component of a program that can be set to different values
 
+ or
+
+The Agile methodology is a way to manage a project by breaking it up into several phases. It involves constant collaboration with stakeholders and continuous improvement at every stage. Once the work begins, teams cycle through a process of planning, executing, and evaluating. Continuous collaboration is vital, both with team members and project stakeholders.
+
+It’s a process for managing a project that involves constant collaboration and working in iterations. Agile project management works on the basis that a project can be continuously improved upon throughout its life cycle, with changes being made quickly and responsively.
+
+Agile is one of the most popular approaches to project management due to its flexibility, adaptability to change, and high level of customer input.
+
 **Benefits of the Agile method**
 * Continuous customer contact
 * The ability to adapt
