@@ -1,4 +1,4 @@
-# Order data json
+# Order JSON Data
 
 
 
@@ -124,4 +124,48 @@
         "contact_Mech_Id": "9000"
     }
 ]
+```
+# OrderContactMech
+
+```JSON
+[{
+    "orderId":"OHD0001",
+    "contactMechPurposeTypeId":"SHIPPING_LOCATION",
+    "contactMechId":"10041"
+}
+{
+    "orderId":"OHD0001",
+    "contactMechPurposeTypeId":"BILLING_LOCATION",
+    "contactMechId":"10042"
+}]
+```
+
+# OrderRole
+
+```JSON
+[{
+    "orderId":"OHD0001",
+    "partyId":"Company",
+    "roleTypeId":"BILL_FROM_VENDOR"
+},
+{
+    "orderId":"OHD0001",
+    "partyId":"DEMO",
+    "roleTypeId":"BILL_TO_CUSTOMER"
+},
+{
+    "orderId":"OHD0001",
+    "partyId":"DEMO",
+    "roleTypeId":"SHIP_TO_CUSTOMER"
+},
+{
+    "orderId":"OHD0001",
+    "partyId":"DEMO",
+    "roleTypeId":"END_USER_CUSTOMER"
+},
+{
+    "orderId":"OHD0001",
+    "partyId":"DEMO",
+    "roleTypeId":"PLACING_CUSTOMER"
+}]
 ```
