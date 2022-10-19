@@ -84,7 +84,7 @@
         "order_Id": "OHD0001",
         "order_Item_Type_Id": "PRODUCT_ORDER_ITEM",
         "order_Item_Seq_Id": "00002",
-        "product_Id": "RAW_APPLE01",
+        "product_Id": "RAW_APPLE02",
         "quantity": "1.00",
         "unit_Price": "700.0",
         "item_Description": "Raw Apple",
@@ -93,7 +93,7 @@
     {
         "order_Id": "OHD0001",
         "order_Item_Type_Id": "PRODUCT_ORDER_ITEM",
-        "order_Item_Seq_Id": "00002",
+        "order_Item_Seq_Id": "00003",
         "product_Id": "RAW_APPLE03",
         "quantity": "1.00",
         "unit_Price": "300.0",
@@ -102,8 +102,8 @@
     },    {
         "order_Id": "OHD0001",
         "order_Item_Type_Id": "PRODUCT_ORDER_ITEM",
-        "order_Item_Seq_Id": "00002",
-        "product_Id": "RAW_APPLE03",
+        "order_Item_Seq_Id": "00004",
+        "product_Id": "RAW_APPLE04",
         "quantity": "1.00",
         "unit_Price": "754.0",
         "item_Description": "Raw Apple",
@@ -171,8 +171,36 @@
 ```
 # SQL for inserting data into order header entity
 
-`INSERT INTO ORDER_HEADER(order_Id,order_Type_Id,order_Date,priority,entry_Date,status_Id,currency_Uom,origin_Facility_Id,product_Store_Id,grand_Total) VALUES ('OHD0001','SALES_ORDER','2022-02-13 09:00:00','1','2022-02-13 09:00:00','ORDER_APPROVED','USD','WebStoreWarehouse','9000',1973.0)`
+```SQL  
+INSERT INTO ORDER_HEADER(order_Id,order_Type_Id,order_Date,priority,entry_Date,status_Id,currency_Uom,origin_Facility_Id,product_Store_Id,grand_Total) VALUES ('OHD0001','SALES_ORDER','2022-02-13 09:00:00','1','2022-02-13 09:00:00','ORDER_APPROVED','USD','WebStoreWarehouse','9000',1973.0)
+```
 
 # SQL for inserting data into order item entity
 
-``
+```SQL  
+INSERT INTO ORDER_ITEM(order_Id,order_Item_Type_Id,order_Item_Seq_Id,product_Id,quantity,unit_Price,item_Description,status_Id) VALUES ('OHD0001','PRODUCT_ORDER_ITEM','00001','RAW_APPLE01',1.00,219.0,'Raw Apple','ITEM_APPROVED')
+INSERT INTO ORDER_ITEM(order_Id,order_Item_Type_Id,order_Item_Seq_Id,product_Id,quantity,unit_Price,item_Description,status_Id) VALUES ('WSCO1','PRODUCT_ORDER_ITEM','00002','RAW_APPLE02',1.00,700.0,'Raw Apple','ITEM_APPROVED')
+INSERT INTO ORDER_ITEM(order_Id,order_Item_Type_Id,order_Item_Seq_Id,product_Id,quantity,unit_Price,item_Description,status_Id) VALUES ('WSCO1','PRODUCT_ORDER_ITEM','00003','RAW_APPLE03',1.00,300.0,'Raw Apple','ITEM_APPROVED')
+INSERT INTO ORDER_ITEM(order_Id,order_Item_Type_Id,order_Item_Seq_Id,product_Id,quantity,unit_Price,item_Description,status_Id) VALUES ('WSCO1','PRODUCT_ORDER_ITEM','00004','RAW_APPLE04',1.00,754.0,'Raw Apple','ITEM_APPROVED')
+```
+# SQL for inserting data into orderItemShipGroup entity
+
+```SQL
+INSERT INTO ORDER_ITEM_SHIP_GROUP(order_Id,ship_Group_Seq_Id,shipment_Method_Type_Id,carrier_Role_Type_Id,facility_Id,contact_Mech_Id) VALUES ('OHD0001','00001','STANDARD','CARRIER','WebStoreWarehouse','9000')
+```
+# SQL for inserting data into orderContactMech entity 
+
+```SQL  
+INSERT INTO ORDER_CONTACT_MECH(order_Id,contact_Mech_Purpose_Type_Id,contact_Mech_Id) VALUES ('OHD0001','ORDER_EMAIL','10041')
+INSERT INTO ORDER_CONTACT_MECH(order_Id,contact_Mech_Purpose_Type_Id,contact_Mech_Id) VALUES ('OHD0001','SHIPPING_LOCATION','10042')
+
+```
+# SQL for inserting data into orderRole entity
+
+```SQL 
+INSERT INTO ORDER_ROLE(order_Id,party_Id,role_Type_Id) VALUES ('OHD0001','COMPANY','BILL_FROM_VENDOR')
+INSERT INTO ORDER_ROLE(order_Id,party_Id,role_Type_Id) VALUES ('OHD0001','P0001','BILL_TO_CUSTOMER')
+INSERT INTO ORDER_ROLE(order_Id,party_Id,role_Type_Id) VALUES ('OHD0001','P0001','SHIP_TO_CUSTOMER')
+INSERT INTO ORDER_ROLE(order_Id,party_Id,role_Type_Id) VALUES ('OHD0001','P0001','END_USER_CUSTOMER')
+INSERT INTO ORDER_ROLE(order_Id,party_Id,role_Type_Id) VALUES ('OHD0001','P0001','PLACING_CUSTOMER')
+```
