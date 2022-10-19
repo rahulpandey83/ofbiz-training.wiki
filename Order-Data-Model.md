@@ -48,3 +48,20 @@
   ]
 }
 ```
+# Order Header
+
+``` 
+[
+    {
+        "order_Id": "OHD0001",
+        "order_Type_Id": "SALES_ORDER",
+        "order_Date": "2022-02-13 09:00:00",
+        "priority": "1",
+        "entry_Date": "2022-02-13 09:00:00",
+        "status_Id": "ORDER_APPROVED",
+        "currency_Uom": "USD",
+        "origin_Facility_Id": "WebStoreWarehouse",
+        "product_Store_Id": "9000",
+        "grand_Total": "1973.0"
+    }
+] ```
