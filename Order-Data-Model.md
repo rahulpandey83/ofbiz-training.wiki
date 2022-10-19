@@ -169,3 +169,10 @@
     "roleTypeId":"PLACING_CUSTOMER"
 }]
 ```
+# SQL for inserting data into order header entity
+
+`INSERT INTO ORDER_HEADER(order_Id,order_Type_Id,order_Date,priority,entry_Date,status_Id,currency_Uom,origin_Facility_Id,product_Store_Id,grand_Total) VALUES ('OHD0001','SALES_ORDER','2022-02-13 09:00:00','1','2022-02-13 09:00:00','ORDER_APPROVED','USD','WebStoreWarehouse','9000',1973.0)`
+
+# SQL for inserting data into order item entity
+
+``
