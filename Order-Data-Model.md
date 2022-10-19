@@ -50,7 +50,7 @@
 ```
 # Order Header
 
-``` 
+``` JSON
 [
     {
         "order_Id": "OHD0001",
@@ -63,5 +63,50 @@
         "origin_Facility_Id": "WebStoreWarehouse",
         "product_Store_Id": "9000",
         "grand_Total": "1973.0"
+    }
+] 
+```
+# OrderItem
+
+```JSON
+[
+    {
+        "order_Id": "OHD0001",
+        "order_Item_Type_Id": "PRODUCT_ORDER_ITEM",
+        "order_Item_Seq_Id": "00001",
+        "product_Id": "RAW_APPLE01",
+        "quantity": "1.00",
+        "unit_Price": "219.0",
+        "item_Description": "Raw Apple",
+        "status_Id": "ITEM_APPROVED"
+    },
+    {
+        "order_Id": "OHD0001",
+        "order_Item_Type_Id": "PRODUCT_ORDER_ITEM",
+        "order_Item_Seq_Id": "00002",
+        "product_Id": "RAW_APPLE01",
+        "quantity": "1.00",
+        "unit_Price": "700.0",
+        "item_Description": "Raw Apple",
+        "status_Id": "ITEM_APPROVED"
+    },
+    {
+        "order_Id": "OHD0001",
+        "order_Item_Type_Id": "PRODUCT_ORDER_ITEM",
+        "order_Item_Seq_Id": "00002",
+        "product_Id": "RAW_APPLE03",
+        "quantity": "1.00",
+        "unit_Price": "300.0",
+        "item_Description": "Raw Apple",
+        "status_Id": "ITEM_APPROVED"
+    },    {
+        "order_Id": "OHD0001",
+        "order_Item_Type_Id": "PRODUCT_ORDER_ITEM",
+        "order_Item_Seq_Id": "00002",
+        "product_Id": "RAW_APPLE03",
+        "quantity": "1.00",
+        "unit_Price": "754.0",
+        "item_Description": "Raw Apple",
+        "status_Id": "ITEM_APPROVED"
     }
 ] ```
