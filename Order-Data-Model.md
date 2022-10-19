@@ -109,4 +109,19 @@
         "item_Description": "Raw Apple",
         "status_Id": "ITEM_APPROVED"
     }
-] ```
+] 
+```
+# OrderItemShipGroup
+
+```JSON
+[
+    {
+        "order_Id": "OHD0001",
+        "ship_Group_Seq_Id": "00001",
+        "shipment_Method_Type_Id": "STANDARD",
+        "carrier_Role_Type_Id": "CARRIER",
+        "facility_Id": "WebStoreWarehouse",
+        "contact_Mech_Id": "9000"
+    }
+]
+```
